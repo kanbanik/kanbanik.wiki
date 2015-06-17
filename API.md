@@ -9,18 +9,18 @@ The API supports both POST a GET HTTP requests. An example of a GET request for 
 All commands which are sent to server are a JSON document which is a value of the *command* arg. All commands start with a *"commandName":"..."* which determines the command and than the rest of the params of the command (in this example the commandName is login and the parameters of the login command are userName and password).
 
 The response from server for the login command is something like this:
-`
+```json
 {"userName":"admin","realName":"Default User","pictureUrl":"","sessionId":"e63c51a1-c316-497e-bcfa-6f264e7714d1","version":3}
-`
+```
 
 which is the JSON description of the user "admin". Please note the *sessionId* and the *version* attributes.
 * sessionId: this session ID has to be stored sent with all the commands to the server for authorization purposes. This sessionId is valid for 8h
 * version: the version for pessimistic locking. Has to be sent to server on update.
 
 So now, when we have successfully logged in and have the sessionId it is possible to request the main query of the application which returns all the boards, projects and tasks (in the Kanbanik web application used when loading the main screen of kanbanik).
-`
+```json
 http://localhost:4041/kanbanik/api?command={"commandName":"getAllBoardsWithProjects","includeTasks":true,"sessionId":"e63c51a1-c316-497e-bcfa-6f264e7714d1"}
-`
+```
 
 (Please note the *sessionId* included).
 In this example there is one board, one project and three workflowitems on it and on the first workflowitem three tasks.
