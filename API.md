@@ -220,19 +220,20 @@ The Kanbanik API is a rewrite of the old proprietary GWT-RPC API to an open JSON
 ## Task
 
 ### Properties of Task Entity
-|| Name || Description ||
-|| id || GUID of the task as stored in DB ||
-|| name || Sort description ||
-|| description || Long description ||
-|| classOfService || Whole class of service entity ||
-|| ticketId || Unique Id of this ticket (without the # sign) ||
-|| workflowitemId || ID of the workflowitem on which this task is ||
-|| version || Version for pessimistic locking ||
-|| projectId || ID of the project on which this task is ||
-|| assignee || Whole User entity ||
-|| order || Order of the task relative to other tasks in one workflowitem ||
-|| dueDate || The due date ||
-|| boardId || ID of the board on which this task is||
+| Name | Description |
+|------ | ---------- |
+| id | GUID of the task as stored in DB |
+| name | Sort description |
+| description | Long description |
+| classOfService | Whole class of service entity |
+| ticketId | Unique Id of this ticket (without the # sign) |
+| workflowitemId | ID of the workflowitem on which this task is |
+| version | Version for pessimistic locking |
+| projectId | ID of the project on which this task is |
+| assignee | Whole User entity |
+| order | Order of the task relative to other tasks in one workflowitem |
+| dueDate | The due date |
+| boardId | ID of the board on which this task is|
 
 ===Task Related Commands===
 || *Command Name* || *Description* || *Arguments* || *Example* ||
