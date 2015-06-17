@@ -18,13 +18,13 @@ which is the JSON description of the user "admin". Please note the *sessionId* a
 * version: the version for pessimistic locking. Has to be sent to server on update.
 
 So now, when we have successfully logged in and have the sessionId it is possible to request the main query of the application which returns all the boards, projects and tasks (in the Kanbanik web application used when loading the main screen of kanbanik).
-{{{
+`
 http://localhost:4041/kanbanik/api?command={"commandName":"getAllBoardsWithProjects","includeTasks":true,"sessionId":"e63c51a1-c316-497e-bcfa-6f264e7714d1"}
-}}}
+`
 
-(Please note the sessionId included).
+(Please note the *sessionId* included).
 In this example there is one board, one project and three workflowitems on it and on the first workflowitem three tasks.
-{{{
+`
 {
    "values":[
       {
@@ -205,19 +205,19 @@ In this example there is one board, one project and three workflowitems on it an
       }
    ]
 }
-}}}
+`
 
 As you can see the response is quite talky, but the structure of the JSON follows exactly the structure of the board (each board has a workflow, the workflow has workflowitems and each workflowitem can have nested workflow.)
 
 OK, so now we had some fun, lets have a look at the details of all the available commands.
 
-=Command Details=
+## Command Details
 
 The Kanbanik API is a rewrite of the old proprietary GWT-RPC API to an open JSON based one, but not really cleaned up. So you will see in lots of places arguments which are not needed for the command but are required (even not used at the end). This will be continually cleaned up, what you see is the first version.
 
-==Task==
+## Task
 
-===Properties of Task Entity===
+### Properties of Task Entity
 || Name || Description ||
 || id || GUID of the task as stored in DB ||
 || name || Sort description ||
