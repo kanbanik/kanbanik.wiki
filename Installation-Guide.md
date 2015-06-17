@@ -39,14 +39,14 @@ credentials: without authentication
 
 If you need to change any of this settings, it can be done only in web.xml. To do it, you need to edit the web.xml inside the WAR archive in the kanbanik-application.war/WEB-INF/web.xml
 The following options are there:
-| Param | Description | Default Value |
-| ----- | ----------- | ------------- |
-| mongoServer | Server where the MongoDB instance is running | 127.0.0.1 |
-| mongoPort | Port on which MongoDB is listening | 27017 |
-| mongoDBName | The name of the DB in the MongoDB instance. Should not make sense to change it. | kanbanikdb | 
-| mongoAuthenticationRequired | If should try to authenticate against MongoDB | false |
-| mongoUser | The user name used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty |
-| mongoPassword | The password used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty |
+| Param | Description | Default Value | 
+| ----- | ----------- | ------------- | 
+| mongoServer | Server where the MongoDB instance is running | 127.0.0.1 | 
+| mongoPort | Port on which MongoDB is listening | 27017 | 
+| mongoDBName | The name of the DB in the MongoDB instance. Should not make sense to change it. | kanbanikdb |  
+| mongoAuthenticationRequired | If should try to authenticate against MongoDB | false | 
+| mongoUser | The user name used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
+| mongoPassword | The password used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
 
 # Install From Sources
 Preconditions:
