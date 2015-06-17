@@ -11,9 +11,9 @@ There are three ways how to install kanbanik:
 * Unzip both archives
 * Copy the kanbanik.war from the kanbanik-application to the jetty/webapps of the kanbanik-runtime (please note that the name must stay be kanbanik.war)
 * on Linux: make the start and stop scripts executable by 
-{{{
+```
 chmod +x start.sh stop.sh
-}}}
+```
 * run the start.sh or start.bat
 * access the kanbanik 
   * for linux: http://localhost:4041/kanbanik/
@@ -55,26 +55,26 @@ Preconditions:
 
 If you have all the preconditions fulfilled, than:
 * First you need to checkout the sources: 
-{{{
+```
 git clone https://code.google.com/p/kanbanik/ 
-}}}
+```
 * Open a console and cd to the 
-{{{
+```
 <kanbanik-root>/kanbanik-parent directory
-}}}
+```
 * Type 
-{{{
+```
 mvn clean install
-}}}
+```
   * If you want to skip the tests, than 
-{{{
+```
 mvn clean install -DskipTests
-}}}
+```
 * This will take a while at the first time, as maven will need to download lots of dependencies.
 * If successfully finished, you should find the final WAR in kanbanik-web: 
-{{{
+```
 <kanbanik-root>/kanbanik-web/target/kanbanik.war
-}}}
+```
 * If yes, you can use this WAR file to deploy to the kanbanik-runtime (Install Using the Runtime) or to your own environment (Install Using WAR file)
 
 # First Login
