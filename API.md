@@ -1,14 +1,12 @@
-# Introduction
-
 In version 0.2.6 the new JSON based API has been introduced to Kanbanik. This API is still just experimental so can change anytime.
 
-= Introduction =
+# Introduction
 
 The API supports both POST a GET HTTP requests. An example of a GET request for login:
 
-{{{
-http://localhost:4041/kanbanik/api?command={"commandName":"login","userName":"admin","password":"admin"}
-}}}
+
+`http://localhost:4041/kanbanik/api?command={"commandName":"login","userName":"admin","password":"admin"}`
+
 
 All commands which are sent to server are a JSON document which is a value of the *command* arg. All commands start with a *"commandName":"..."* which determines the command and than the rest of the params of the command (in this example the commandName is login and the parameters of the login command are userName and password).
 
