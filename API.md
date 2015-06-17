@@ -4,16 +4,14 @@ In version 0.2.6 the new JSON based API has been introduced to Kanbanik. This AP
 
 The API supports both POST a GET HTTP requests. An example of a GET request for login:
 
-
 `http://localhost:4041/kanbanik/api?command={"commandName":"login","userName":"admin","password":"admin"}`
 
-
-All commands which are sent to server are a JSON document which is a value of the *command* arg. All commands start with a *"commandName":"..."* which determines the command and than the rest of the params of the command (in this example the commandName is login and the parameters of the login command are userName and password).
+All commands which are sent to server are a JSON document which is a value of the **command** arg. All commands start with a **"commandName":"..."** which determines the command and than the rest of the params of the command (in this example the commandName is login and the parameters of the login command are userName and password).
 
 The response from server for the login command is something like this:
-{{{
+`
 {"userName":"admin","realName":"Default User","pictureUrl":"","sessionId":"e63c51a1-c316-497e-bcfa-6f264e7714d1","version":3}
-}}}
+`
 
 which is the JSON description of the user "admin". Please note the *sessionId* and the *version* attributes.
   * sessionId: this session ID has to be stored sent with all the commands to the server for authorization purposes. This sessionId is valid for 8h
