@@ -1,0 +1,1 @@
+![Balanced Througput Approach Configuration](http://jelkosz.github.io/kanbanik/images/screenshots/balancedThrougputApproachConf.png)
