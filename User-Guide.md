@@ -1,6 +1,4 @@
-#summary Description of the Kanbanik API
-
-= Introduction =
+# Introduction
 
 In version 0.2.6 the new JSON based API has been introduced to Kanbanik. This API is still just experimental so can change anytime.
 
