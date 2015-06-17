@@ -25,7 +25,7 @@ http://localhost:4041/kanbanik/api?command={"commandName":"getAllBoardsWithProje
 (Please note the *sessionId* included).
 In this example there is one board, one project and three workflowitems on it and on the first workflowitem three tasks.
 
-`{`
+    `{`
    `"values":[`
       `{`
          `"board":{`
@@ -204,7 +204,7 @@ In this example there is one board, one project and three workflowitems on it an
          `}`
       `}`
    `]`
-`}`
+    `}`
 
 
 As you can see the response is quite talky, but the structure of the JSON follows exactly the structure of the board (each board has a workflow, the workflow has workflowitems and each workflowitem can have nested workflow.)
