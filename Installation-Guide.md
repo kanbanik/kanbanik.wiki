@@ -39,6 +39,7 @@ credentials: without authentication
 
 If you need to change any of this settings, it can be done only in web.xml. To do it, you need to edit the web.xml inside the WAR archive in the kanbanik-application.war/WEB-INF/web.xml
 The following options are there:
+
 | Param | Description | Default Value | 
 | ----- | ----------- | ------------- | 
 | mongoServer | Server where the MongoDB instance is running | 127.0.0.1 | 
