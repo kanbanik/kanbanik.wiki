@@ -1,1 +1,0 @@
-The free and opensource Kanban board
