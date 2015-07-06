@@ -1,3 +1,12 @@
+# Version 0.2.9
+The main intent of this release was to bring the long needed tags feature to support the typical Kanban flows with "blocked" tag or "RC marking" etc. It also contains:
+* Changed UI to be more eye-candy
+* Support for ctrl+a keyboard shortcut to select all tasks (or only the ones in the specific workflowitem if some selected)
+* Support for mass-move of tasks
+* Support for moving tasks from board to board
+* gzipping of the communication between server and browser (performance enhancement)
+* Big performance enhancement while rendering the board first time (first load much faster)
+
 # Version 0.2.8 
 The main intent of this release was to enhance the usability of Kanbanik by various (mainly frontend) changes
 * Add filters on Boards screen (https://code.google.com/p/kanbanik/issues/detail?id=8)
