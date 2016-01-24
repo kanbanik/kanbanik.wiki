@@ -4,7 +4,7 @@ Current version of the application is 0.2.8
 
 | File | Description | Download Link |
 | ---- | ----------- | ------------- |
-| kanbanik-application-0.2.9 | *Stable* Main application (WAR file) without the runtime. Can be deployed to any java web server. Default Credentials: Username: admin Password: admin | 
+| kanbanik-application-0.2.9 | *Stable* Main application (WAR file) without the runtime. Can be deployed to any java web server. Default Credentials: Username: admin Password: admin | http://sourceforge.net/projects/kanbanik/files/kanbanik-application-0.2.9.zip/download |
 | kanbanik-application-1.0.0-RC1 | *Release Candidate* Main application (WAR file) without the runtime. Can be deployed to any java web server. Default Credentials: Username: admin Password: admin | 
 http://sourceforge.net/projects/kanbanik/files/kanbanik-application-1.0.0-RC1.zip/download |
 | kanbanik-application-0.2.8 | *Stable* Main application (WAR file) without the runtime. Can be deployed to any java web server. Default Credentials: Username: admin Password: admin | http://sourceforge.net/projects/kanbanik/files/kanbanik-application-0.2.8.zip/download |
