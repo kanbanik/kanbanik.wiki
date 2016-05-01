@@ -1,3 +1,9 @@
+# Version 1.0.0
+The main intent of this release was to make kanbanik usable for bigger/more structured teams by introducing fine grained authentication system. It also contains:
+* Enhanced UI
+* don't use cookies to store sessions
+* performance enhancements (mostly in mass delete)
+
 # Version 0.2.9
 The main intent of this release was to bring the long needed tags feature to support the typical Kanban flows with "blocked" tag or "RC marking" etc. It also contains:
 * Changed UI to be more eye-candy
