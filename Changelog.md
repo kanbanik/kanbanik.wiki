@@ -2,6 +2,7 @@
 The main intent of this release was to make kanbanik usable for bigger/more structured teams by introducing fine grained authentication system. It also contains:
 * Enhanced UI
 * don't use cookies to store sessions
+* support for server side filtering and bookmarkable links to boards/projects
 * performance enhancements (mostly in mass delete)
 
 # Version 0.2.9
