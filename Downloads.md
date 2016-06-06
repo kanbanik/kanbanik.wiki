@@ -25,8 +25,8 @@ Current stable version of the application is 1.0.1
 
 # Runtimes
 
-This table contains the convenient runtime for simple install. Contains jetty, mongoDB and start scripts. Does not contain the application itself.
-The description how to install kanbanik to your own app server is found https://github.com/kanbanik/kanbanik/wiki/Installation-Guide
+This table contains the convenient runtime for simple install. The runtime contains jetty, mongoDB and start/stop scripts. Does not contain the application itself.
+The description how to install kanbanik to your own app server is found here: https://github.com/kanbanik/kanbanik/wiki/Installation-Guide
 
 | Version | Download Link |
 | ---- | ------------- |
