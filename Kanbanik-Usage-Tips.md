@@ -20,5 +20,5 @@ Each of this epics can than reference a particular board used to manage the team
 6. now you need to wire the task from the high level board to the copied link. It can be done using the _tag_ feature
 7. so, click edit task and in _tags_ part pick _new_. Fill the name in (for example Detailed Board in the example above) and paste the copied link to the low level board to the _on click url_ part. 
 8. Save this task
-9. After this you will have a task which has a tag shown with name "Detailed Board". If clicked, in a new tab the detailed board will be shown.
-10. This nesting can be done indefinitely. You can also use the permissions feature introduced in 1.0 to grant permissions to team members depending which level of board they are allowed to see/move taks on/edit the board itself etc.
+9. After this you will have a task which has a tag shown with name "Detailed Board": ![Task With Link To Board](http://kanbanik.github.io/kanbanik/images/wiki/taskWithDetailedBoard.png). If clicked, a new tab with the detailed board will be shown.
+10. This nesting can be done indefinitely. You can also use the permissions feature introduced in 1.0 to fine tune which team member is allowed to do what with the particular boards.
