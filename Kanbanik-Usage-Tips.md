@@ -10,7 +10,7 @@ In order to keep a high level overview you could have a board which looks like t
 ![High Level View](http://kanbanik.github.io/kanbanik/images/wiki/highLevel.png)
 
 Each of this epics can than reference a particular board used to manage the team implementing it. This can be achieved by a using a _tag_ and the _make link_ feature:
-1. click the "Make Link" picture next to the high level board name: ![Link Picture](http://kanbanik.github.io/kanbanik/images/wiki/linkImage.png)
+* 1. click the "Make Link" picture next to the high level board name: ![Link Picture](http://kanbanik.github.io/kanbanik/images/wiki/linkImage.png)
 2. bookmark the provided link - it looks like this http://your-url/#[{"bid":"575d5c1ce4b0e7b3afa290db"}]
 3. this will do a server side filter showing only this particular board. Use this link to look at the high level part board
 4. create a low level board - may look like tihs: 
