@@ -1,34 +1,17 @@
 # How to Install and Run Kanbanik
 
 There are three ways how to install kanbanik:
-* The simple way: using the runtime
-* The intermediate way: using the WAR file
-* The hard way: from sources
-
-# Install Using the Runtime
-* Download the kanbanik-runtime-0.2.x.zip from the download section for your operating system.
-* Download the kanbanik-application-0.2.x.zip from the download section
-* Unzip both archives
-* Copy the kanbanik.war from the kanbanik-application to the jetty/webapps of the kanbanik-runtime (please note that the name must stay be kanbanik.war)
-* on Linux: make the start and stop scripts executable by 
-```
-chmod +x start.sh stop.sh
-```
-* run the start.sh or start.bat
-* access the kanbanik 
-  * for linux: http://localhost:4041/kanbanik/
-  * for windows http://localhost:8080/kanbanik/
-* to stop the application
-  * for linux run ./stop.sh
-  * for windows press ctrl+c in both windows which got opened after running the start.bat
+* Using built WAR file
+* From sources
 
 # Install Using WAR file
 * Install MongoDB (2.2.0 or higher)
 * Run MongoDB on default port (27017)
-* Install a java web server of your choice (e.g. jetty, tomcat, etc.) 
+* Install java
+* Install a java web server of your choice (e.g. jetty, tomcat, etc.).
 * Download the kanbanik-application-0.2.x.zip from the download section
 * Unpack the application
-* Deploy the kanbanik.war file into the web server
+* Deploy the kanbanik.war file into the web server. For example on jetty just drop the war file into jetty/webapps folder.
 
 # Changing the MongoDB connection settings
 By default, Kanbanik will try to login to mongo instance with the following settings:
@@ -58,7 +41,7 @@ Preconditions:
 If you have all the preconditions fulfilled, than:
 * First you need to checkout the sources: 
 ```
-git clone https://code.google.com/p/kanbanik/ 
+git clone https://github.com/kanbanik/kanbanik.git
 ```
 * Open a console and cd to the 
 ```
