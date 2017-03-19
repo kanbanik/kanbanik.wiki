@@ -9,7 +9,7 @@ There are three ways how to install kanbanik:
 * Run MongoDB on default port (27017)
 * Install java
 * Install a java web server of your choice (e.g. jetty, tomcat, etc.).
-* Download the kanbanik-application-0.2.x.zip from the download section
+* Download the kanbanik-application-<version>.zip from the download section
 * Unpack the application
 * Deploy the kanbanik.war file into the web server. For example on jetty just drop the war file into jetty/webapps folder.
 
