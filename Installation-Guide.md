@@ -10,7 +10,7 @@ Kanbanik is now available also as a docker container: https://hub.docker.com/r/j
 To install it, run the following commands (works on Linux):
 * create a directory for mongodb to store the data, e.g.: `mkdir -p /data/localdb`
 * set the proper selinux policy on it: `chcon -Rt svirt_sandbox_file_t /data/db`
-* create a network for mongodb and kanbanik to talk: `docker network create --driver bridge kanbanik_nw`
+* create a network for mongodb and kanbanik to talk on: `docker network create --driver bridge kanbanik_nw`
 * get the mongodb: `docker pull mongo`
 * run mongo: `docker run -d -v /data/localdb:/data/db --network=kanbanik_nw --name mongodbserver mongo`
 * get the kanbanik: `docker pull jelkosz/kanbanik`
