@@ -27,25 +27,6 @@ Now you will be able to access kanbanik on the 8080 port of localhost.
 * Unpack the application
 * Deploy the kanbanik.war file into the web server. For example on jetty just drop the war file into jetty/webapps folder.
 
-# Changing the MongoDB connection settings
-By default, Kanbanik will try to login to mongo instance with the following settings:
-server: 127.0.0.1
-port: 27017
-db name: kanbanikdb
-credentials: without authentication
-
-If you need to change any of this settings, it can be done only in web.xml. To do it, you need to edit the web.xml inside the WAR archive in the kanbanik-application.war/WEB-INF/web.xml
-The following options are there:
-
-| Param | Description | Default Value | 
-| ----- | ----------- | ------------- | 
-| mongoServer | Server where the MongoDB instance is running | 127.0.0.1 | 
-| mongoPort | Port on which MongoDB is listening | 27017 | 
-| mongoDBName | The name of the DB in the MongoDB instance. Should not make sense to change it. | kanbanikdb |  
-| mongoAuthenticationRequired | If should try to authenticate against MongoDB | false | 
-| mongoUser | The user name used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
-| mongoPassword | The password used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
-
 # Install From Sources
 Preconditions:
 * JDK 1.6 or higher properly installed and set up
@@ -80,3 +61,38 @@ mvn clean install -DskipTests
 After you have successfully installed Kanbanik, you will need to log in. The default credentials are:
 * **Username:** admin
 * **Password:** admin
+
+# Configuration Parameters
+Kanbanik is configured by editing the web.xml file or by the providing environment variables to it (since 1.0.2). 
+Both have the same name. If both provided, the environment variable has priority. To change the web.xml, you need to edit it inside the WAR archive in the kanbanik-application.war/WEB-INF/web.xml
+
+By default, Kanbanik will try to login to mongo instance with the following settings:
+server: 127.0.0.1
+port: 27017
+db name: kanbanikdb
+credentials: without authentication
+
+The following options are available (since version 1.0.2):
+
+| Param | Description | Default Value | 
+| ----- | ----------- | ------------- | 
+| MONGODB_HOST | Server where the MongoDB instance is running | 127.0.0.1 | 
+| MONGODB_PORT | Port on which MongoDB is listening | 27017 | 
+| MONGODB_DATABASE | The name of the DB in the MongoDB instance. Should not make sense to change it. | kanbanikdb |  
+| MONGODB_AUTHENTICATION_REQUIRED | If should try to authenticate against MongoDB | false | 
+| MONGODB_USER | The user name used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
+| MONGODB_PASSWORD | The password used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
+| ENABLE_GZIP_COMMUNICATION | By default, kanbanik will gzip the commnunication between frontend and backend. This option can disable it | true |
+| ENABLE_ACCESS_CONTROL_HEADERS | Allows / disallows the following headers: "Access-Control-Allow-Origin", "*"  "Access-Control-Allow-Methods", "PUT, GET, POST, DELETE, OPTIONS", "Access-Control-Allow-Headers","origin, access-control-allow-methods, content-type, access-control-allow-origin, access-control-allow-headers", "Access-Control-Max-Age", "1800" | false |
+ 
+
+The following options are available (up to version 1.0.1):
+
+| Param | Description | Default Value | 
+| ----- | ----------- | ------------- | 
+| mongoServer | Server where the MongoDB instance is running | 127.0.0.1 | 
+| mongoPort | Port on which MongoDB is listening | 27017 | 
+| mongoDBName | The name of the DB in the MongoDB instance. Should not make sense to change it. | kanbanikdb |  
+| mongoAuthenticationRequired | If should try to authenticate against MongoDB | false | 
+| mongoUser | The user name used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
+| mongoPassword | The password used to connect to MongoDB - ignored when mongoAuthenticationRequired is false | empty | 
