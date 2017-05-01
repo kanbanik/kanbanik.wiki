@@ -1,8 +1,16 @@
 # How to Install and Run Kanbanik
 
 There are three ways how to install kanbanik:
+* Install from docker
 * Using built WAR file
 * From sources
+
+# Install from docker
+Kanbanik is now available also as a docker container: https://hub.docker.com/r/jelkosz/kanbanik/
+To install it, run the following commands:
+* docker network create --driver bridge kanbanik_nw
+* docker run -d --network=kanbanik_nw --name mongodbserver mongo
+* docker run -d --network kanbanik_nw -p 8080:8080 -e MONGODB_HOST='mongodbserver' jelkosz/kanbanik
 
 # Install Using WAR file
 * Install MongoDB (2.2.0 or higher)
