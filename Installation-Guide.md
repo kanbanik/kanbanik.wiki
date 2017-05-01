@@ -7,12 +7,16 @@ There are three ways how to install kanbanik:
 
 # Install from docker
 Kanbanik is now available also as a docker container: https://hub.docker.com/r/jelkosz/kanbanik/
-To install it, run the following commands:
-* docker network create --driver bridge kanbanik_nw
-* docker pull mongo
-* docker run -d --network=kanbanik_nw --name mongodbserver mongo
-* docker pull jelkosz/kanbanik
-* docker run -d --network kanbanik_nw -p 8080:8080 -e MONGODB_HOST='mongodbserver' jelkosz/kanbanik
+To install it, run the following commands (works on Linux):
+* create a directory for mongodb to store the data, e.g.: mkdir -p /data/localdb
+* set the proper selinux policy on it: chcon -Rt svirt_sandbox_file_t /data/db
+* create a network for mongodb and kanbanik to talk: docker network create --driver bridge kanbanik_nw
+* get the mongodb: docker pull mongo
+* run mongo: docker run -d -v /data/localdb:/data/db --network=kanbanik_nw --name mongodbserver mongo
+* get the kanbanik: docker pull jelkosz/kanbanik
+* run kanbanik: docker run -d --network kanbanik_nw -p 8080:8080 -e MONGODB_HOST='mongodbserver' jelkosz/kanbanik
+
+Now you will be able to access kanbanik on the 8080 port of localhost.
 
 # Install Using WAR file
 * Install MongoDB (2.2.0 or higher)
