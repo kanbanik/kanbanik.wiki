@@ -18,6 +18,34 @@ To install it, run the following commands (works on Linux):
 
 Now you will be able to access kanbanik on the 8080 port of localhost.
 
+## with Docker Compose
+
+A setup similar to running the individual Docker commands from above can be achieved with Docker Compose. An exemplary `docker-compose.yml` looks like:
+
+```
+version: "2"
+
+services:
+  kanbanik:
+    image: jelkosz/kanbanik
+    ports:
+    - 8080:8080
+    environment:
+      MONGODB_HOST: "mongo"
+    networks:
+    - backend
+
+  mongo:
+    image: mongo
+    volumes:
+    - "./data:/data/db"
+    networks:
+    - backend
+
+networks:
+  backend:
+```
+
 # Install Using WAR file
 * Install MongoDB (2.2.0 or higher)
 * Run MongoDB on default port (27017)
